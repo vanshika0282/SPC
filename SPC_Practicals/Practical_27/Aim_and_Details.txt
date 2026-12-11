@@ -1,0 +1,9 @@
+Practical 27
+
+Aim:
+Create a program to add two distances in inch & feet using the concept of structures.
+
+Concept Used / Relevant Details:
+Structure members, normalization of inches and arithmetic on structures.
+
+Source note: Program and experiment description are transcribed from the supplied SPC practical file.

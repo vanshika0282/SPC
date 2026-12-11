@@ -1,0 +1,9 @@
+Practical 21
+
+Aim:
+Experiment with auto, static, register, and extern variables.
+
+Concept Used / Relevant Details:
+Storage classes and scope/lifetime using a function and global variable.
+
+Source note: Program and experiment description are transcribed from the supplied SPC practical file.

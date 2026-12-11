@@ -1,0 +1,9 @@
+Practical 24
+
+Aim:
+Create a program to Multiply Two Matrices Using Multi-Dimensional Arrays.
+
+Concept Used / Relevant Details:
+Matrix dimensions, nested loops and triple-loop matrix multiplication.
+
+Source note: Program and experiment description are transcribed from the supplied SPC practical file.

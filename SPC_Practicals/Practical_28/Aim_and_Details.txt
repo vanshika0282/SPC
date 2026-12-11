@@ -1,0 +1,9 @@
+Practical 28
+
+Aim:
+Create a program to add two complex numbers using the concept of structures in C.
+
+Concept Used / Relevant Details:
+Complex number structure, member access and real/imaginary addition.
+
+Source note: Program and experiment description are transcribed from the supplied SPC practical file.

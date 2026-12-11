@@ -1,0 +1,9 @@
+Practical 8
+
+Aim:
+Write a program using ternary operator to find the maximum of three numbers. Perform type casting between int, float, and char types.
+
+Concept Used / Relevant Details:
+Nested if-else, relational comparisons and ternary operator.
+
+Source note: Program and experiment description are transcribed from the supplied SPC practical file.

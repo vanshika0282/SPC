@@ -1,0 +1,9 @@
+Practical 20
+
+Aim:
+Write user-defined functions for (a) calculating factorial, (b) checking prime number, and (c) swapping two numbers.
+
+Concept Used / Relevant Details:
+User-defined functions, return values, pointer parameters and function reuse.
+
+Source note: Program and experiment description are transcribed from the supplied SPC practical file.

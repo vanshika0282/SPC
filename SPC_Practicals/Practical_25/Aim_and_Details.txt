@@ -1,0 +1,9 @@
+Practical 25
+
+Aim:
+Use array concept to find transpose of a Matrix.
+
+Concept Used / Relevant Details:
+Two-dimensional arrays and row-column interchange for transpose.
+
+Source note: Program and experiment description are transcribed from the supplied SPC practical file.

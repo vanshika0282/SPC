@@ -1,0 +1,9 @@
+Practical 19
+
+Aim:
+Write program to Display Prime Numbers Between Intervals Using Function.
+
+Concept Used / Relevant Details:
+Function definition/call, parameters, return values and loop-based primality.
+
+Source note: Program and experiment description are transcribed from the supplied SPC practical file.

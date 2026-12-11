@@ -1,0 +1,9 @@
+Practical 15
+
+Aim:
+Write the following programs using switch case statement: (i) To check that an input alphabet is vowel or consonant (ii) To check whether a number is positive, negative or zero.
+
+Concept Used / Relevant Details:
+Switch-case selection, character cases and sign checks.
+
+Source note: Program and experiment description are transcribed from the supplied SPC practical file.

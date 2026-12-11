@@ -1,0 +1,9 @@
+Practical 1
+
+Aim:
+Install C compiler (GCC/Code::Blocks), set up IDE, compile and run the first "Hello, World!" program. Understand program structure, preprocessors, and compilation flow.
+
+Concept Used / Relevant Details:
+Installation of GCC compiler, IDE setup, compilation, execution and program structure.
+
+Source note: Program and experiment description are transcribed from the supplied SPC practical file.

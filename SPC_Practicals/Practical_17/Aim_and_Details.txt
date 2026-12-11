@@ -1,0 +1,9 @@
+Practical 17
+
+Aim:
+Write the program to print the following pattern:
+
+Concept Used / Relevant Details:
+Nested loops and arithmetic to generate a formatted multiplication table.
+
+Source note: Program and experiment description are transcribed from the supplied SPC practical file.

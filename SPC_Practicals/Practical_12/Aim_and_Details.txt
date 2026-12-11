@@ -1,0 +1,9 @@
+Practical 12
+
+Aim:
+Create a program to check a number is Armstrong or not using for loop.
+
+Concept Used / Relevant Details:
+Digit extraction using modulus/division and power calculation.
+
+Source note: Program and experiment description are transcribed from the supplied SPC practical file.

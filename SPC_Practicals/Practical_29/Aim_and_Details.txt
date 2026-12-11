@@ -1,0 +1,9 @@
+Practical 29
+
+Aim:
+Implement in C to store the information of five employees using both concepts i.e. array of structure and array within structure.
+
+Concept Used / Relevant Details:
+Array of structures, input/output of records and field access.
+
+Source note: Program and experiment description are transcribed from the supplied SPC practical file.

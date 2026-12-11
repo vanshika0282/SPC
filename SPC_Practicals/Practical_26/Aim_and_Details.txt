@@ -1,0 +1,9 @@
+Practical 26
+
+Aim:
+Implement a structure for student details. Store multiple students in an array and display their information.
+
+Concept Used / Relevant Details:
+Structure declaration, structure variable, array of structures and field access.
+
+Source note: Program and experiment description are transcribed from the supplied SPC practical file.

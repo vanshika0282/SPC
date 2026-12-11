@@ -1,0 +1,9 @@
+Practical 2
+
+Aim:
+Write a simple C program to print "Hello, C!" on the screen. Include comments, experiment with main() function and basic syntax. Compile and run the program.
+
+Concept Used / Relevant Details:
+Header file, main function, block structure, single-line and multi-line comments.
+
+Source note: Program and experiment description are transcribed from the supplied SPC practical file.

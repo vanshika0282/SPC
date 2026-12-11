@@ -1,0 +1,9 @@
+Practical 13
+
+Aim:
+Create a program to count the digits in a number and then print the reverse of the number also.
+
+Concept Used / Relevant Details:
+Looping, modulus, integer division and digit accumulation.
+
+Source note: Program and experiment description are transcribed from the supplied SPC practical file.

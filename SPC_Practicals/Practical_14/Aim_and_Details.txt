@@ -1,0 +1,9 @@
+Practical 14
+
+Aim:
+Implement a program to generate the Fibonacci series.
+
+Concept Used / Relevant Details:
+Loop iteration and updating previous/current terms.
+
+Source note: Program and experiment description are transcribed from the supplied SPC practical file.

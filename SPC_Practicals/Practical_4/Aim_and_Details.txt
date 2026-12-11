@@ -1,0 +1,9 @@
+Practical 4
+
+Aim:
+Write a C program to take user input of name, age, and marks in three subjects. Print the details in a formatted way.
+
+Concept Used / Relevant Details:
+Character/string input, integer input and formatted output using printf/scanf.
+
+Source note: Program and experiment description are transcribed from the supplied SPC practical file.

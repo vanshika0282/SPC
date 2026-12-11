@@ -1,0 +1,9 @@
+Practical 18
+
+Aim:
+Write programs for: (a) printing first 10 Fibonacci numbers, (b) sum of even numbers till N, (c) use break/continue/goto in a loop.
+
+Concept Used / Relevant Details:
+break, continue and goto demonstrations with Fibonacci and even sum.
+
+Source note: Program and experiment description are transcribed from the supplied SPC practical file.

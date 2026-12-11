@@ -1,0 +1,9 @@
+Practical 10
+
+Aim:
+Create a program that calculates grades based on marks using if-else-if and else-if ladder. Implement a switch-case for displaying grade remarks.
+
+Concept Used / Relevant Details:
+Conditional statements and selection based on marks/grade.
+
+Source note: Program and experiment description are transcribed from the supplied SPC practical file.

@@ -1,0 +1,9 @@
+Practical 23
+
+Aim:
+Practice while an array of integers is given, find all duplicates in the array.
+
+Concept Used / Relevant Details:
+Array traversal, nested loops and duplicate detection.
+
+Source note: Program and experiment description are transcribed from the supplied SPC practical file.

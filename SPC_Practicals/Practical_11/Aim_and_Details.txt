@@ -1,0 +1,9 @@
+Practical 11
+
+Aim:
+Create a program using while loop to print the sum of first n natural numbers.
+
+Concept Used / Relevant Details:
+While-loop condition, counter update and cumulative sum.
+
+Source note: Program and experiment description are transcribed from the supplied SPC practical file.
